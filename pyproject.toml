@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safetygate-lab"
+version = "0.1.0"
+description = "Exact small-scale laboratory for safety fragility as an attention routing bottleneck (arXiv:2612.29802)"
+requires-python = ">=3.10"
+
+[tool.setuptools]
+packages = ["safetygate_lab"]
